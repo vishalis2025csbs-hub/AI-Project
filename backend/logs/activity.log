@@ -1,0 +1,33 @@
+{"email":"swathi@gmail.com","level":"info","message":"Student logged in","studentID":"6b166148194f7de24c4ce8f2","timestamp":"2026-12-07T09:24:23.295Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-07T09:31:04.071Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-07T09:31:04.219Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-07T09:31:28.627Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-07T09:31:28.772Z"}
+{"email":"swathi@gmail.com","level":"info","message":"Student logged in","studentID":"6b166148194f7de24c4ce8f2","timestamp":"2026-12-07T09:32:44.347Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-07T09:32:48.355Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-07T09:32:48.467Z"}
+{"email":"swathi@gmail.com","level":"info","message":"Student logged in","studentID":"6b166148194f7de24c4ce8f2","timestamp":"2026-12-08T07:37:00.848Z"}
+{"level":"info","message":"Student added","studentID":"6b17b39c21d80b9960739eff","timestamp":"2026-12-08T07:37:01.191Z"}
+{"email":"swathi@gmail.com","level":"info","message":"Student logged in","studentID":"6b166148194f7de24c4ce8f2","timestamp":"2026-12-08T07:40:25.697Z"}
+{"email":"test@gmail.com","error":"E11000 duplicate key error collection: test.students index: email_1 dup key: { email: \"test@gmail.com\" }","level":"error","message":"Error adding student","timestamp":"2026-12-08T07:40:25.970Z"}
+{"email":"swathi@gmail.com","level":"info","message":"Student logged in","studentID":"6b166148194f7de24c4ce8f2","timestamp":"2026-12-08T07:42:57.439Z"}
+{"email":"test@gmail.com","error":"E11000 duplicate key error collection: test.students index: email_1 dup key: { email: \"test@gmail.com\" }","level":"error","message":"Error adding student","timestamp":"2026-12-08T07:42:59.178Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-08T09:34:49.390Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-08T09:49:06.766Z"}
+{"level":"info","message":"Student added","studentID":"6b17d2923bcdd4fcb5ea586b","timestamp":"2026-12-08T09:49:06.877Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-08T10:07:38.343Z"}
+{"level":"info","message":"Student added","studentID":"6b17d6eaaec86ad0c0a302fe","timestamp":"2026-12-08T10:07:38.471Z"}
+{"level":"info","message":"Student added","studentID":"6b17d6eaaec86ad0c0a302ff","timestamp":"2026-12-08T10:07:38.555Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-08T10:07:57.613Z"}
+{"level":"info","message":"Student added","studentID":"6b17d6fd91aea9780a782e44","timestamp":"2026-12-08T10:07:57.737Z"}
+{"level":"info","message":"Student added","studentID":"6b17d6fd91aea9780a782e45","timestamp":"2026-12-08T10:07:57.845Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-08T10:08:32.296Z"}
+{"level":"info","message":"Student added","studentID":"6b17d720e7cf8d74bfd6e4f6","timestamp":"2026-12-08T10:08:32.412Z"}
+{"level":"info","message":"Student added","studentID":"6b17d720e7cf8d74bfd6e4f7","timestamp":"2026-12-08T10:08:32.496Z"}
+{"level":"info","message":"Student updated","studentID":"6b17d720e7cf8d74bfd6e4f7","timestamp":"2026-12-08T10:08:32.511Z"}
+{"level":"info","message":"All students fetched","timestamp":"2026-12-08T10:32:19.876Z"}
+{"level":"info","message":"Student added","studentID":"6b17dcb318abc5525f56a885","timestamp":"2026-12-08T10:32:19.992Z"}
+{"level":"info","message":"Student added","studentID":"6b17dcb418abc5525f56a886","timestamp":"2026-12-08T10:32:20.090Z"}
+{"level":"info","message":"Student updated","studentID":"6b17dcb418abc5525f56a886","timestamp":"2026-12-08T10:32:20.097Z"}
+{"level":"info","message":"Student added","studentID":"6b17dcb418abc5525f56a887","timestamp":"2026-12-08T10:32:20.181Z"}
+{"level":"info","message":"Student deleted","studentID":"6b17dcb418abc5525f56a887","timestamp":"2026-12-08T10:32:20.186Z"}

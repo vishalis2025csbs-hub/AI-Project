@@ -1,0 +1,2 @@
+{"email":"test@gmail.com","error":"E11000 duplicate key error collection: test.students index: email_1 dup key: { email: \"test@gmail.com\" }","level":"error","message":"Error adding student","timestamp":"2026-12-08T07:40:25.970Z"}
+{"email":"test@gmail.com","error":"E11000 duplicate key error collection: test.students index: email_1 dup key: { email: \"test@gmail.com\" }","level":"error","message":"Error adding student","timestamp":"2026-12-08T07:42:59.178Z"}
